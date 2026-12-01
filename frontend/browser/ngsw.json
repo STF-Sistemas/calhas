@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1795800856567,
+  "timestamp": 1796125882369,
   "index": "/index.csr.html",
   "assetGroups": [
     {
@@ -157,7 +157,7 @@
     "/icons/icon-96x96.png": "8d6b1b645b801e8e14aba0c8aa9c365d704696fe",
     "/icons/icon-maskable-192x192.png": "efa79c7125ff6390deadfdbcd3a26d408efde183",
     "/icons/icon-maskable-512x512.png": "795621dad125b80c3bc3534887339ba329d6bb6a",
-    "/index.csr.html": "f2de0722ff6d6d32729fbbede30dd4f34c7d0a9b",
+    "/index.csr.html": "0a96e0b9dc8be8be1b9a816a7435e4ee8dce185d",
     "/logo.svg": "b067355570bbb3f011d66bc508e7bcb0ad6df67e",
     "/main-J65KUW6I.js": "c7abfada64712c7da467038595a90cd946fa2974",
     "/manifest.webmanifest": "8ef9ae216f4190b6452f264800dfe0bdf8a910e0",
